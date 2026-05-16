@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard | The Intelligence Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#d7e2ff",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-tertiary": "#3c2f00",
+                        "outline-variant": "#414754",
+                        "on-tertiary-container": "#4e3d00",
+                        "on-error": "#690005",
+                        "on-background": "#e1e2ea",
+                        "on-primary-fixed-variant": "#004590",
+                        "on-secondary": "#072f62",
+                        "surface-bright": "#36393f",
+                        "surface-container-high": "#272a30",
+                        "background": "#101319",
+                        "outline": "#8b91a0",
+                        "primary-container": "#448fff",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#2d3036",
+                        "inverse-primary": "#005cbc",
+                        "surface-container": "#1d2025",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#32353b",
+                        "tertiary-container": "#cba72f",
+                        "tertiary-fixed": "#ffe088",
+                        "on-primary-container": "#002859",
+                        "on-surface-variant": "#c1c6d7",
+                        "error": "#ffb4ab",
+                        "secondary-fixed": "#d7e2ff",
+                        "surface-container-highest": "#32353b",
+                        "on-primary-fixed": "#001b3f",
+                        "tertiary": "#e9c349",
+                        "on-surface": "#e1e2ea",
+                        "on-tertiary-fixed": "#241a00",
+                        "secondary-container": "#26467a",
+                        "on-secondary-container": "#97b5f1",
+                        "on-primary": "#002f66",
+                        "surface-tint": "#abc7ff",
+                        "surface-container-lowest": "#0b0e13",
+                        "secondary-fixed-dim": "#abc7ff",
+                        "secondary": "#abc7ff",
+                        "on-secondary-fixed-variant": "#26467a",
+                        "inverse-surface": "#e1e2ea",
+                        "surface": "#101319",
+                        "surface-dim": "#101319",
+                        "surface-container-low": "#191c21",
+                        "primary": "#abc7ff",
+                        "on-secondary-fixed": "#001b3f",
+                        "primary-fixed-dim": "#abc7ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(50, 53, 59, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .ghost-border {
+            outline: 1px solid rgba(139, 145, 160, 0.15);
+        }
+        .liquid-gradient {
+            background: linear-gradient(135deg, #abc7ff 0%, #448fff 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-slate-900/60 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(68,143,255,0.06)]">
+<nav class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto font-['Inter'] tracking-tight text-on-surface-variant">
+<div class="text-xl font-black tracking-tighter text-blue-200">The Intelligence Atelier</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">Courses</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">Hackathons</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">About</a>
+<div class="h-4 w-px bg-white/10 mx-2"></div>
+<button class="liquid-gradient text-on-primary-container px-6 py-2 rounded-xl font-bold hover:scale-105 transition-transform duration-300">
+                    Logout
+                </button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto min-h-screen">
+<!-- Welcome Header -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-tertiary font-label text-xs uppercase tracking-[0.2em] font-bold mb-3 block">Student Dashboard</span>
+<h1 class="text-4xl md:text-6xl font-headline font-black text-on-surface tracking-tighter">Welcome back, Julian Architect</h1>
+</div>
+<div class="flex gap-4">
+<div class="glass-panel ghost-border px-6 py-3 rounded-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-bold text-sm">420 XP</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Navigation Tabs -->
+<div class="flex flex-wrap gap-8 mb-12 border-b border-white/5 pb-2">
+<button class="text-blue-200 border-b-2 border-blue-400 pb-3 px-1 font-semibold transition-all">Enrolled Courses</button>
+<button class="text-slate-500 hover:text-blue-100 pb-3 px-1 transition-all">Assignments</button>
+<button class="text-slate-500 hover:text-blue-100 pb-3 px-1 transition-all">Certificates</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+<!-- Active Courses Column -->
+<div class="lg:col-span-2 space-y-8">
+<div class="flex items-center justify-between">
+<h2 class="text-2xl font-headline font-bold">Active Pursuits</h2>
+<span class="text-on-surface-variant text-sm font-medium">2 in progress</span>
+</div>
+<!-- Course Card 1 -->
+<div class="glass-panel ghost-border rounded-xl p-8 hover:scale-[1.01] transition-all duration-500 group">
+<div class="flex flex-col md:flex-row gap-8">
+<div class="w-full md:w-48 h-32 rounded-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="abstract digital visualization of neural networks and glowing artificial intelligence nodes in deep blue and gold" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsOLEO8-15zaih5jLJiN-LT22UwIodtphpl5Gf9_QanV3sb238xF68wWR7hmUW_6v9O_hyr1cB_UvHQnqeBOsfcziJh6VAd9MoSMWgaKMMhIvSfMNHmNVDPWtxBHjAOIFPrjPX_55yqCh8uDGYeiDBGX4fbfh4fF-8HocDhA1vzGj25HZ4ouVLusk3r1W4BGp7mNKdR6Dy-SCBDAtpe3SLSv5bvvWganH4XtgPgvcRvP_5Yb6mnGVo4R-b29oIBAW8w_RYnAusLW_w"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-blue-100">Neural Architecture Design</h3>
+<span class="bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Module 4 of 12</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Mastering the fundamentals of transformer layers and attention mechanisms in sovereign AI models.</p>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold uppercase tracking-tighter">
+<span class="text-slate-500">Progress</span>
+<span class="text-primary">68%</span>
+</div>
+<div class="w-full h-1 bg-white/5 rounded-full overflow-hidden">
+<div class="h-full liquid-gradient w-[68%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="glass-panel ghost-border rounded-xl p-8 hover:scale-[1.01] transition-all duration-500 group">
+<div class="flex flex-col md:flex-row gap-8">
+<div class="w-full md:w-48 h-32 rounded-lg overflow-hidden shrink-0">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="futuristic architectural blueprint of a digital city with floating geometric structures and cyan accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2GXWAXPpwfqCsA2L2wzAZkhUdgqqFzFSlY4hwMbkBBt4KMAmybYobGoxWWh3NaD32uMaqT5qPtdm5nLpG_AOCjWXMAm1VZJDXGVNJ91brZGtL3hoq4taLoAdiq3xHf5kMcgwAyBTa9P4Fd48gt_p7kn3PgMJWwWPa1RhhwG7sDGJ6xGT9rtzRMrOJXhO5du9e3pEA8u9dFvmSHdmYM5TzH8yn1Jvz2usrbjZsvlRMirggCMgX3UnHdDgc3iJ_YG0qvzk-hjURp0j6"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-blue-100">The Sovereign Architect</h3>
+<span class="bg-primary/10 text-primary text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Module 1 of 8</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Defining the ethos of intentional AI systems through philosophical and technical frameworks.</p>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold uppercase tracking-tighter">
+<span class="text-slate-500">Progress</span>
+<span class="text-primary">12%</span>
+</div>
+<div class="w-full h-1 bg-white/5 rounded-full overflow-hidden">
+<div class="h-full liquid-gradient w-[12%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar / Completed Section -->
+<div class="space-y-8">
+<h2 class="text-2xl font-headline font-bold">Completed</h2>
+<div class="space-y-4">
+<!-- Certificate Card 1 -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-2 border-tertiary flex items-center justify-between group hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 glass-panel rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">LLM Fine-Tuning</h4>
+<p class="text-xs text-slate-500">Completed June 12, 2024</p>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</button>
+</div>
+<!-- Certificate Card 2 -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-2 border-tertiary flex items-center justify-between group hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 glass-panel rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Prompt Engineering Elite</h4>
+<p class="text-xs text-slate-500">Completed May 04, 2024</p>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</button>
+</div>
+</div>
+<!-- AI Insight Card -->
+<div class="glass-panel ghost-border rounded-xl p-8 relative overflow-hidden mt-12 shadow-[0_0_40px_rgba(68,143,255,0.06)]">
+<div class="absolute top-0 left-0 w-full h-1 liquid-gradient opacity-40"></div>
+<div class="flex items-center gap-2 mb-6">
+<span class="text-tertiary font-label text-[10px] font-bold tracking-[0.1em] uppercase">AI Mentor Suggestion</span>
+</div>
+<p class="text-blue-100 font-medium italic mb-6 leading-relaxed">"Based on your progress in Neural Architecture, the 'Advanced Latent Spaces' hackathon might be the perfect next milestone."</p>
+<button class="w-full py-3 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 text-sm font-bold transition-all">Explore Hackathons</button>
+</div>
+</div>
+</div>
+</main>
+<!-- SideNavBar (Floating AI Assistant) -->
+<aside class="fixed bottom-8 right-8 z-50 flex items-center justify-center">
+<button class="bg-blue-400/90 backdrop-blur-md rounded-full p-4 text-slate-900 shadow-[0_0_40px_rgba(171,199,255,0.3)] border border-white/20 hover:scale-110 transition-transform active:scale-90 flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<span class="text-[10px] font-bold uppercase tracking-widest hidden group-hover:block">AI Assistant</span>
+</button>
+</aside>
+<!-- Footer -->
+<footer class="bg-slate-950 w-full py-16 px-8 mt-auto tonal-shift">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto font-['Inter'] leading-relaxed text-slate-400">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-bold text-blue-100 mb-6">The Intelligence Atelier</div>
+<p class="text-sm">Architecting the future through intentional artificial intelligence education.</p>
+</div>
+<div>
+<h5 class="text-blue-300 font-bold mb-6">Navigation</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Courses</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Hackathons</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Corporate Training</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-blue-300 font-bold mb-6">Support</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Contact Us</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-blue-300 font-bold mb-6">Newsletter</h5>
+<div class="flex gap-2">
+<input class="bg-surface-container-high border-none rounded-lg text-sm focus:ring-1 focus:ring-primary w-full" placeholder="Email Address" type="email"/>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto border-t border-white/5 mt-16 pt-8 text-xs text-slate-500 text-center md:text-left">
+            © 2024 The Intelligence Atelier. All rights reserved.
+        </div>
+</footer>
+</body></html>

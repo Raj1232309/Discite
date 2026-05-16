@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#d7e2ff",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-tertiary": "#3c2f00",
+                    "outline-variant": "#414754",
+                    "on-tertiary-container": "#4e3d00",
+                    "on-error": "#690005",
+                    "on-background": "#e1e2ea",
+                    "on-primary-fixed-variant": "#004590",
+                    "on-secondary": "#072f62",
+                    "surface-bright": "#36393f",
+                    "surface-container-high": "#272a30",
+                    "background": "#101319",
+                    "outline": "#8b91a0",
+                    "primary-container": "#448fff",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "error-container": "#93000a",
+                    "inverse-on-surface": "#2d3036",
+                    "inverse-primary": "#005cbc",
+                    "surface-container": "#1d2025",
+                    "on-error-container": "#ffdad6",
+                    "surface-variant": "#32353b",
+                    "tertiary-container": "#cba72f",
+                    "tertiary-fixed": "#ffe088",
+                    "on-primary-container": "#002859",
+                    "on-surface-variant": "#c1c6d7",
+                    "error": "#ffb4ab",
+                    "secondary-fixed": "#d7e2ff",
+                    "surface-container-highest": "#32353b",
+                    "on-primary-fixed": "#001b3f",
+                    "tertiary": "#e9c349",
+                    "on-surface": "#e1e2ea",
+                    "on-tertiary-fixed": "#241a00",
+                    "secondary-container": "#26467a",
+                    "on-secondary-container": "#97b5f1",
+                    "on-primary": "#002f66",
+                    "surface-tint": "#abc7ff",
+                    "surface-container-lowest": "#0b0e13",
+                    "secondary-fixed-dim": "#abc7ff",
+                    "secondary": "#abc7ff",
+                    "on-secondary-fixed-variant": "#26467a",
+                    "inverse-surface": "#e1e2ea",
+                    "surface": "#101319",
+                    "surface-dim": "#101319",
+                    "surface-container-low": "#191c21",
+                    "primary": "#abc7ff",
+                    "on-secondary-fixed": "#001b3f",
+                    "primary-fixed-dim": "#abc7ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            background: rgba(50, 53, 59, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .ghost-border-top {
+            border-top: 1px solid rgba(139, 145, 160, 0.15);
+        }
+        .liquid-metal-gradient {
+            background: linear-gradient(135deg, #abc7ff 0%, #448fff 100%);
+        }
+        .perspective-card {
+            transform: perspective(1000px) rotateX(2deg) rotateY(-1deg);
+            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .perspective-card:hover {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1.02);
+            box-shadow: 0 0 40px rgba(68, 143, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-900/60 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(68,143,255,0.06)]">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-blue-200">The Intelligence Atelier</div>
+<div class="hidden md:flex items-center space-x-12 font-['Inter'] tracking-tight text-on-surface-variant">
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">Courses</a>
+<a class="text-blue-200 border-b-2 border-blue-400 pb-1" href="#">Hackathons</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center bg-white/5 rounded-full px-4 py-2 border border-white/10">
+<span class="material-symbols-outlined text-slate-400 text-sm mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-on-surface-variant w-48 p-0" placeholder="Search events..." type="text"/>
+</div>
+<button class="bg-white/5 hover:bg-white/10 text-blue-200 px-6 py-2 rounded-full font-bold transition-all duration-300 active:scale-95">Login</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow pt-32 pb-24 px-6">
+<div class="max-w-7xl mx-auto">
+<!-- Hero Header Section -->
+<header class="mb-20">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary/5 border border-tertiary/10 mb-6">
+<span class="text-[10px] font-bold uppercase tracking-widest text-tertiary">Live Competitions</span>
+<span class="flex h-2 w-2 rounded-full bg-tertiary ml-3 animate-pulse"></span>
+</div>
+<h1 class="text-6xl md:text-8xl font-black tracking-tight mb-8 max-w-4xl">
+                    Forge the <span class="text-primary italic">Future</span> of Intelligence.
+                </h1>
+<p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+                    Access high-stakes AI hackathons curated for elite builders. Deploy agents, fine-tune models, and architect the next sovereign systems.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="liquid-metal-gradient text-on-primary-container font-bold px-8 py-4 rounded-xl transition-all hover:brightness-110 active:scale-95">Create Hackathon</button>
+<button class="bg-surface-container-highest hover:bg-surface-bright text-on-surface font-bold px-8 py-4 rounded-xl transition-all border border-outline-variant/20">Active Filters</button>
+</div>
+</header>
+<!-- Bento Grid Layout for Hackathons -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Featured Hackathon (Wide) -->
+<div class="md:col-span-8 perspective-card glass-panel rounded-3xl p-8 relative overflow-hidden flex flex-col justify-between min-h-[440px] ghost-border-top">
+<div class="absolute inset-0 z-0 opacity-40">
+<img class="w-full h-full object-cover grayscale brightness-50" data-alt="Futuristic glowing digital grid representing neural networks and artificial intelligence on a dark abstract background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6tq8k9BTaRATaLQ8bdm_heYnojm4UPfuIwfkoXxQBapMw1gztYR--R8Pl9suABC2C1WEGBa0NdxKAJN-yeZuaYGmYJiRuTfRSkYOzF90tfBuazlVzKTEpi5knkJ6mQCWO1mKttPSKywUduugagQnbz1CddLT3LYhDhohGEH6OvnBIp5MlpwMxRbS7C6P5NPGBT_zV9k09A3rMbw4Qjfu80phg_dyZaZVNN8qlviDaC6RChXvalmf0PehxEaREg51BJ90DbCLBO1Nt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+</div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-6">
+<span class="bg-tertiary/10 text-tertiary text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-tertiary/20">Prestige Series</span>
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-surface-container-lowest" data-alt="Portrait of a young male developer in casual attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCO8YBmQsmqHwEamB_hFHt-1Jm4q_RMth6e9GIoGU1RcyXbMu-Bv0bbUurUtUWH1mSfEQWfW0DNUIwk_-f6Qv_c2tyXq10bTf2gni4VsVCf9I2dsbMCGXtolKpfI5FnEWlDziSr1bizGqmzvAuyJZOzkVZR2KFQt6fWwPo0hAugGAU3hiDASY2mSN24TId36FufdtgBBpTRQWqa-a5noSqJMiAuRqf6AgX1wZNnrO32ujEF1hieewEjPDNo9Bq0l0ggcQBPJuwbo6lG"/>
+<img class="w-10 h-10 rounded-full border-2 border-surface-container-lowest" data-alt="Portrait of a professional woman with a confident expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAQTi5KFXYxFyEysocve2thWnHcex3FebohjAzqnAa_xDhdLzQEOh0fo5TA2rxFKGggXvGGWpr0bOUid2QTYjhu9CjNSoND7R_sfTWJ7942KSgtzNNJjjMCroZnNXNayggXbwRUWogvpQztDSp9nGtEsjpJU1_fcY4bIDqikpzeG6up1q_h3IGxSHcvgn1KByyQ1OleXJj0PBV_w-dakvqdzrAS03tlDuPCBvj_ofrgF6BqcEMuAHh5NTNjNbAceoPiZWmy-LDGVwE"/>
+<div class="w-10 h-10 rounded-full border-2 border-surface-container-lowest bg-surface-container-highest flex items-center justify-center text-[10px] font-bold">+140</div>
+</div>
+</div>
+<h2 class="text-4xl font-bold mb-4">Neural Architecture 2024</h2>
+<p class="text-on-surface-variant max-w-md leading-relaxed mb-6">Optimizing transformer efficiency for edge deployment. $50k prize pool sponsored by Atelier Ventures.</p>
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="text-xs font-medium text-primary px-3 py-1 rounded-md bg-primary/5">#EdgeComputing</span>
+<span class="text-xs font-medium text-primary px-3 py-1 rounded-md bg-primary/5">#LLMOps</span>
+<span class="text-xs font-medium text-primary px-3 py-1 rounded-md bg-primary/5">#Rust</span>
+</div>
+</div>
+<div class="relative z-10 flex flex-col sm:flex-row items-center gap-4">
+<button class="liquid-metal-gradient text-on-primary-container font-bold px-8 py-3 rounded-xl w-full sm:w-auto">Join Hackathon</button>
+<button class="bg-white/5 hover:bg-white/10 text-on-surface-variant px-8 py-3 rounded-xl font-bold flex items-center justify-center gap-2 w-full sm:w-auto transition-all">
+<span class="material-symbols-outlined text-xl">share</span>
+                            Invite Teammates
+                        </button>
+<div class="sm:ml-auto flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary">schedule</span>
+<span class="text-sm font-semibold">Ends in 4 Days</span>
+</div>
+</div>
+</div>
+<!-- Secondary Card -->
+<div class="md:col-span-4 perspective-card bg-surface-container-low rounded-3xl p-8 flex flex-col justify-between ghost-border-top">
+<div>
+<div class="mb-6">
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary bg-primary/5 px-3 py-1 rounded-full">New Entry</span>
+</div>
+<h3 class="text-2xl font-bold mb-3">Autonomous Agents Sprint</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Build multi-agent swarms that handle complex financial reconciliations without human oversight.</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="text-xs font-medium text-on-surface-variant px-2 py-1 rounded bg-surface-container-highest">#Agents</span>
+<span class="text-xs font-medium text-on-surface-variant px-2 py-1 rounded bg-surface-container-highest">#Fintech</span>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-2 text-on-surface-variant mb-6 text-sm">
+<span class="material-symbols-outlined text-primary text-sm">calendar_today</span>
+                            Sept 15 - Sept 22
+                        </div>
+<button class="w-full bg-surface-container-highest hover:bg-surface-bright py-3 rounded-xl font-bold transition-all active:scale-95">View Details</button>
+</div>
+</div>
+<!-- Another Entry -->
+<div class="md:col-span-4 perspective-card bg-surface-container-low rounded-3xl p-8 flex flex-col justify-between ghost-border-top">
+<div class="mb-8">
+<img class="w-full h-32 object-cover rounded-xl mb-6 grayscale brightness-75 hover:grayscale-0 transition-all duration-700" data-alt="High tech circuit board with glowing cyan data lines and cyber security aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPbauyksvX9OALWV30tf301pJhf0K7hLfL0A7gEiReIUtg5IBRFCAyiSjHo6W35I08xIAtDpWQBIMtLu1dfKMBsqVcSlPAEY2voZ3iEXa5vtcQIhSEa7xGPZ6ohWK4P-myteJ65vIHNCvCC9QFBBMpmCF-g9gpHx6ESyoEEc0mLpSKI1Va74HWYsYXq5sZ82Dmpc9Xcqm8C1r2vpNJMED48HMxDH5geIKSpRsK1zkLi9yLGFt-DwsMSkGE9ZGMgca6UNtIzHgJwAsq"/>
+<h3 class="text-2xl font-bold mb-3">Zero-Knowledge AI</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4">Privacy-preserving inference challenges using ZKPs.</p>
+<div class="flex gap-2">
+<span class="text-xs font-medium text-tertiary px-2 py-1 rounded bg-tertiary/5">#ZKP</span>
+<span class="text-xs font-medium text-tertiary px-2 py-1 rounded bg-tertiary/5">#Privacy</span>
+</div>
+</div>
+<button class="w-full bg-primary/10 hover:bg-primary/20 text-primary py-3 rounded-xl font-bold transition-all active:scale-95">Join Challenge</button>
+</div>
+<!-- Wide Info Card -->
+<div class="md:col-span-8 perspective-card bg-surface-container-lowest border border-outline-variant/10 rounded-3xl p-10 flex flex-col md:flex-row gap-12 items-center">
+<div class="flex-1">
+<h3 class="text-3xl font-black mb-4">Teammate Discovery</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Need a specialist? Our AI-driven matching engine connects you with architects, researchers, and engineers based on your stack and goals.</p>
+<div class="flex items-center gap-6">
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-on-surface">1.2k+</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Builders Ready</span>
+</div>
+<div class="h-8 w-px bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-on-surface">45</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Open Teams</span>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full flex flex-col gap-3">
+<div class="glass-panel p-4 rounded-xl flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">link</span>
+</div>
+<span class="text-sm font-mono text-on-surface-variant">atelier.ai/h/na2024/inv...</span>
+</div>
+<button class="text-primary text-xs font-bold uppercase tracking-wider">Copy Link</button>
+</div>
+<p class="text-[10px] text-slate-500 italic text-center px-4">Share this link with your squad to automatically form a team for the Neural Architecture hackathon.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- SideNavBar (Floating FAB) -->
+<div class="fixed bottom-8 right-8 z-50">
+<div class="flex items-center justify-center bg-blue-400/90 backdrop-blur-md rounded-full p-4 shadow-[0_0_40px_rgba(171,199,255,0.3)] hover:scale-110 hover:brightness-110 transition-transform cursor-pointer group active:scale-90 duration-150 border border-white/20">
+<span class="material-symbols-outlined text-slate-900" data-icon="smart_toy">smart_toy</span>
+<span class="hidden group-hover:block ml-2 text-[10px] font-bold uppercase tracking-widest text-slate-900 mr-1">AI Assistant</span>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-slate-950 w-full py-16 px-8 mt-auto tonal-shift bg-slate-950">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto font-['Inter'] leading-relaxed text-slate-400">
+<div class="col-span-1">
+<div class="text-lg font-bold text-blue-100 mb-6">The Intelligence Atelier</div>
+<p class="text-sm mb-6 max-w-xs">A sovereign space for the architects of artificial intelligence. Elite training, curated challenges, global impact.</p>
+</div>
+<div class="col-span-1">
+<h4 class="text-blue-300 font-bold mb-4 uppercase text-xs tracking-widest">Platform</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Courses</a></li>
+<li><a class="hover:text-blue-200 transition-colors text-blue-300" href="#">Hackathons</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Corporate Training</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-blue-300 font-bold mb-4 uppercase text-xs tracking-widest">Connect</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Contact Us</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Twitter</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Discord</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-blue-300 font-bold mb-4 uppercase text-xs tracking-widest">Legal</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="text-xs text-slate-500">© 2024 The Intelligence Atelier. All rights reserved.</div>
+<div class="flex gap-6">
+<span class="text-[10px] font-bold uppercase tracking-widest text-tertiary">ISO 27001 Certified</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary">Sovereign Architect Approved</span>
+</div>
+</div>
+</footer>
+</body></html>

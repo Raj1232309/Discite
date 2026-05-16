@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Course Marketplace | The Intelligence Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#d7e2ff",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-tertiary": "#3c2f00",
+                    "outline-variant": "#414754",
+                    "on-tertiary-container": "#4e3d00",
+                    "on-error": "#690005",
+                    "on-background": "#e1e2ea",
+                    "on-primary-fixed-variant": "#004590",
+                    "on-secondary": "#072f62",
+                    "surface-bright": "#36393f",
+                    "surface-container-high": "#272a30",
+                    "background": "#101319",
+                    "outline": "#8b91a0",
+                    "primary-container": "#448fff",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "error-container": "#93000a",
+                    "inverse-on-surface": "#2d3036",
+                    "inverse-primary": "#005cbc",
+                    "surface-container": "#1d2025",
+                    "on-error-container": "#ffdad6",
+                    "surface-variant": "#32353b",
+                    "tertiary-container": "#cba72f",
+                    "tertiary-fixed": "#ffe088",
+                    "on-primary-container": "#002859",
+                    "on-surface-variant": "#c1c6d7",
+                    "error": "#ffb4ab",
+                    "secondary-fixed": "#d7e2ff",
+                    "surface-container-highest": "#32353b",
+                    "on-primary-fixed": "#001b3f",
+                    "tertiary": "#e9c349",
+                    "on-surface": "#e1e2ea",
+                    "on-tertiary-fixed": "#241a00",
+                    "secondary-container": "#26467a",
+                    "on-secondary-container": "#97b5f1",
+                    "on-primary": "#002f66",
+                    "surface-tint": "#abc7ff",
+                    "surface-container-lowest": "#0b0e13",
+                    "secondary-fixed-dim": "#abc7ff",
+                    "secondary": "#abc7ff",
+                    "on-secondary-fixed-variant": "#26467a",
+                    "inverse-surface": "#e1e2ea",
+                    "surface": "#101319",
+                    "surface-dim": "#101319",
+                    "surface-container-low": "#191c21",
+                    "primary": "#abc7ff",
+                    "on-secondary-fixed": "#001b3f",
+                    "primary-fixed-dim": "#abc7ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(50, 53, 59, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .prestige-glow {
+            box-shadow: 0 0 15px rgba(233, 195, 73, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-900/60 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(68,143,255,0.06)]">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-blue-200">The Intelligence Atelier</div>
+<div class="hidden md:flex items-center space-x-8 font-['Inter'] tracking-tight text-on-surface-variant">
+<a class="text-blue-200 border-b-2 border-blue-400 pb-1" href="#">Courses</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">Hackathons</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-white/5 rounded-full px-4 py-2 border border-white/10">
+<span class="material-symbols-outlined text-sm text-outline mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 text-on-surface placeholder:text-outline" placeholder="Search knowledge..." type="text"/>
+</div>
+<button class="px-6 py-2 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary-fixed font-bold text-sm hover:scale-95 transition-all duration-200">Login</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-7xl mx-auto">
+<!-- Header Section -->
+<header class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="text-tertiary text-xs font-bold tracking-widest uppercase mb-4 block">Marketplace</span>
+<h1 class="text-5xl md:text-6xl font-black tracking-tight text-on-surface mb-6 leading-tight">Master the <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Latent Space.</span></h1>
+<p class="text-lg text-on-surface-variant leading-relaxed">Curated high-fidelity educational tracks for the next generation of sovereign architects and AI orchestrators.</p>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="Portrait of a professional man in a dark studio setting with soft blue rim lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpvh8Mt0DNfKro3e5agOudZC_gOET8CE5m8bvgnJRUErWAQWnE8_Sv36Qzx401yYOKcNxniBMl5YgVayhXoI3oAJ_nDcndakSTxAt5WoYSXu_fdKTePKbyGmu-fPmQEJ0vOh7cJkF9mF6JvEs-maPwhPAxjqAYhWIW0EJPl_ntfF8ESs0LkPdVegt524lB6Xs-kKcJ3ugsYKmQgxcu9pc0njeQoxDLGjSqOdsZSfWDe8_tHmgCt5A36rWD8uF4eZr2SQWucn1LsEl6"/>
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="Portrait of a professional woman with confident expression, dramatic lighting and dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt1Wvdddu2ov11Vuk3niBrKwggA6TYBdALiYxR0VNSNKRHtjgJVTFKaRDwR7syF7aXhxT4EJzpQilmnApbOBCHtE2n1VUAUT5fXZzGVMHiIj2qRO8ctIkfDSw-QPP-Q67XgJvHG9jEN2-PGRNd7e71W2grk5VXeLhVrsikHHX88JPG1fmNA2d9rArepAwgGlBbZ_4NOo0x9LR2yhZZyKiQycKUWxV5S-iEfkuxTwjp3lmqrXcFKyrfbnlWowTu3G-CoE_LEhzTaU8b"/>
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="Close up portrait of a student, cinematic lighting, tech environment background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-jmSFmdrueSEHnmQEHrq0h-WoolK3WrXJlwJeH32FCUoIpVZedn2fJcze7471TAs0YeUEqTv69yQm9mXCutW_X-nOPDfLWFTeK0MItP0Z0UFaS_iBTggQYjsV3JvLZ40E9Q1KThaKF8by7uX6RViPRvsW9iD7yEXzqG9p5jaRYHyyqKD-SdV-lTRvkk_eI1CKWVGY2wUkFCwk_jOv-6RxBSlE_4EWmYtuqGJ-cUdEOpblq1el-ynpCTX1EW6e5GhiX3JjEEDoiWcV"/>
+</div>
+<span class="text-sm font-medium text-outline">+2,400 Students</span>
+</div>
+</div>
+</header>
+<!-- Filters Section -->
+<div class="flex overflow-x-auto pb-8 gap-4 no-scrollbar">
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-primary-container text-on-primary-container font-semibold text-sm transition-all">All Modules</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest font-medium text-sm transition-all">Prompt Engineering</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest font-medium text-sm transition-all">LLM Orchestration</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest font-medium text-sm transition-all">Generative Art</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest font-medium text-sm transition-all">Ethical AI</button>
+<button class="whitespace-nowrap px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-highest font-medium text-sm transition-all">Autonomous Agents</button>
+</div>
+<!-- Course Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Course Card 1 -->
+<div class="group relative flex flex-col glass-card rounded-xl overflow-hidden border-t border-white/10 hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Abstract neural network visualization with glowing blue nodes and digital flowing particles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF_wO0LDyWqnvfK_RLeR6z1pAFkBXHLULIkABtajxZ8n70RtnGC2NjcVe2sN8sFR3TSN-aGN9QF_ZsX95mgk9NQKrvHedD0_wyF2YmnNtbhM25svh-R9ZYxL6ery20g5e60zB_VcpjKqbPse0PEtxd8KGNWExibtxOFCvNEy6aCrxcqAVZ0jurPUlF4golvltSgOKSUn2px0X6ZY-vGTdw2SYtc8VIW0rN163NAHDWrvMGEGc_hDnF_HTwNovzP4dr07UYsjkk69BU"/>
+<div class="absolute top-4 left-4 bg-tertiary/10 backdrop-blur-md border border-tertiary/20 px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="text-[10px] font-bold uppercase tracking-widest text-tertiary">Prestige Tier</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-on-surface leading-snug">Mastering Claude: Contextual Excellence</h3>
+<span class="text-primary font-black">₹550</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Deep dive into Anthropic's reasoning models. Learn constitutive AI and complex context window management for enterprise-scale prompts.</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-2 text-outline text-xs">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>12 Hours</span>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            View Syllabus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="group relative flex flex-col glass-card rounded-xl overflow-hidden border-t border-white/10 hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="High tech digital interface with intricate golden circuitry patterns on a deep black background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe_B_UOkAEzHasU1f000i02WnOGDm3V98N3yucEWbwlhjW76pBlvarK1rXiaO1LEHCo9wkGWHghf0WorqYMDTrGby4WAtpZT1PCvKifqxQxgNt5ciyZPG5-QxI3ZAFbkZflYnwMaL7i6zSL4aYPp0LfvO1jeVuTR4_jZ2i5QctikE5_vcTQ9YeiHH5GcbTObXiN6NakVbosFPh-ifsfuIlAMTVnSjLpT7TSzktMxznYMvFyvWd-p-oe309QvNqpp73XkSJ-tIpCgzw"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-on-surface leading-snug">Mastering Gemini: Multimodal Mastery</h3>
+<span class="text-primary font-black">₹480</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Harness Google's most capable model. Explore native multimodality across video, audio, and vast codebases with the 1.5 Pro architecture.</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-2 text-outline text-xs">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>9 Hours</span>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            View Syllabus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="group relative flex flex-col glass-card rounded-xl overflow-hidden border-t border-white/10 hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Futuristic dark studio with neon blue light strips and geometric architectural shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQZoCDqmGKzGOoAqe9OXZqbSgbwMdn0hnQj2dGFx5RF1OawHFXip4p7SKGxliOBZzQRNL3iHLAHzuUV8jLBX9UQhUyFt8bQhzWfQyyJMi3aoE-bwB_CNAMz2_JNjZsnWDlCgjmN9q87vG-yIZykNqo735DiQvRS1iEhINYNB0EJFvV-dA2m2PKY5TySiIb0Kis9LKGZgf4fObZ2TwqrMG98wO6gVd1-NqVGh-10SZFV-cGllLISKyWBAvZnmVKNZ3EswN4eQIQ8y1Z"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-on-surface leading-snug">Prompt Engineering Masterclass</h3>
+<span class="text-primary font-black">₹320</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">From Zero-Shot to Chain-of-Thought. The fundamental frameworks used by top AI researchers to extract maximum performance from LLMs.</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-2 text-outline text-xs">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>15 Hours</span>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            View Syllabus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 4 -->
+<div class="group relative flex flex-col glass-card rounded-xl overflow-hidden border-t border-white/10 hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Minimalist top view of professional designer workspace with glowing digital tablets and atmospheric shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkCJ2XxX4uspn1ISoz92ufRwvhUag8EhWwdAucfReEMLP6khEiVQQR3jF6ysrKZ1e9HThbx1B_bg7P6ZgSNYwc87IH-S8icC8JJ7bxpitZbFIUrl4731h-62fr7KFyxqpTe4thubBUFug7ljLcA97nVky68y4pVfJKiugpDgaZQ5DXfmpaJq-aziVB8q9Lk2NYIXix7Fca1k_katXjigAUO6-DNGSvd3vsVEb1AvAW0eEqZqyObk5D2VztqdpC23lfqMyZdv9IClK-"/>
+<div class="absolute top-4 left-4 bg-tertiary/10 backdrop-blur-md border border-tertiary/20 px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="text-[10px] font-bold uppercase tracking-widest text-tertiary">New Release</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-on-surface leading-snug">Visual Synthesis: Midjourney &amp; Beyond</h3>
+<span class="text-primary font-black">₹290</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Master the art of latent space photography. Learn parameters, stylize tags, and professional post-production for AI-generated assets.</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-2 text-outline text-xs">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>7 Hours</span>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            View Syllabus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 5 -->
+<div class="group relative flex flex-col glass-card rounded-xl overflow-hidden border-t border-white/10 hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Macro photo of high performance computer chip with glowing electric blue trails of data" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD41_Ip1r51uSR_cP89-tF1pqi9anMmqpHv4YbkJvgVi2VpqdoNLnQHIF_NGWkbQ0TAfsjPBzh8jhgZK5UgiJ4IL-SF6EEnWj06KQUWLmtUORYEwHXuaKEay1_CISyyONYPFz65VdoLEmCNnksvFkrx8iFvbzOKKALK818YOVR3JxIlhx6uNHoD7ylvYoZNMak0HcPAX9i-NdtmWMZ8irDQuNOVt71lDdY3ogyd9H80msOClhy-r-fVGw3gHnu9muPIBJztHYC6hj4K"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-on-surface leading-snug">AI Strategy for Executives</h3>
+<span class="text-primary font-black">₹600</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Frameworks for navigating the AI revolution. Cost-benefit analysis of RAG vs Fine-tuning and infrastructure roadmap planning.</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-2 text-outline text-xs">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>4 Hours</span>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            View Syllabus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 6 -->
+<div class="group relative flex flex-col glass-card rounded-xl overflow-hidden border-t border-white/10 hover:scale-[1.02] transition-all duration-300">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Cinematic satellite view of earth at night with glowing network connections between global hubs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-VPQPHJs9_0O1xESLNTadZe-CAX-lktiRWOgK_G2sQc4tILKnMh5giFoezms7b04E_PByPdzIvwN4T0CcMQkWn1Ntlpv0KNZmEy3erguullO-TD633KP89o5vHUG8Thz3zp6ZXQSq0p63YhKoEXPHxx5Xn9goz_zG-HZur-i6ftFdpO4ShXJEuH8iLV0zhOP71QiKMlc3ooZBXTQRxS_Dam8r-ZavKk-y7ex_kltOyGLewIZzWAPSCmqytODBX10CyjUFGD7Ejrtu"/>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-on-surface leading-snug">Autonomous Agent Frameworks</h3>
+<span class="text-primary font-black">₹420</span>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Building with AutoGPT, CrewAI, and LangGraph. Learn how to design multi-agent systems that solve complex, multi-step tasks.</p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-2 text-outline text-xs">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>18 Hours</span>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            View Syllabus <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Section (Asymmetric) -->
+<section class="mt-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 bg-surface-container-low rounded-2xl p-1 lg:rotate-[-1deg]">
+<div class="relative rounded-xl overflow-hidden aspect-[16/9]">
+<img class="w-full h-full object-cover" data-alt="Smooth flowing wave patterns in gradients of blue and violet with a grainy organic texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOmxvKlhuLqFkCymWc0VQDDac_te80cACLaoOBLr2UfS4Jl5YbJIVFN8TXdAw1QO-SCk8XJ2uzPiRmonLi9u1_MTHZqHglkylYX1YOgnb0iE_YHgk-ksmOQebhTiRAJZoxyAzxYx6FucUnUESYFISN6VojRDRCynJ5H33mnq6N_nQbudSXc-gSbVQItjZKzleW9zxAM4FcCZ4p1BkRyBEsH8pdgl9Wy3fCmmpkYCXJgQY4mnIQ9NtY5BKS75aCPT-3V4rUaWahnhSc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<div class="bg-tertiary px-3 py-1 rounded-full text-on-tertiary text-[10px] font-black tracking-widest uppercase mb-4 inline-block">Certification Program</div>
+<h2 class="text-3xl font-bold text-white max-w-md">The Intelligence Architect Professional Certificate</h2>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-6">
+<h3 class="text-2xl font-bold text-on-surface">The ultimate career accelerator.</h3>
+<p class="text-on-surface-variant leading-relaxed">Combine multiple modules into a single, prestige-grade certification. Includes personalized portfolio review and exclusive access to our network of high-growth AI startups.</p>
+<ul class="space-y-4 mb-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">verified</span>
+<span class="text-sm text-on-surface">Digital credential verifiable on Ethereum</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">group</span>
+<span class="text-sm text-on-surface">Private alumni lounge access</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">rocket_launch</span>
+<span class="text-sm text-on-surface">Direct recruitment pipeline</span>
+</li>
+</ul>
+<button class="w-full py-4 rounded-xl bg-surface-container-highest text-primary font-bold border border-primary/20 hover:bg-primary/10 transition-colors">Apply for Cohort 4</button>
+</div>
+</section>
+</main>
+<!-- SideNavBar (FAB Style) -->
+<div class="fixed bottom-8 right-8 z-50 flex flex-col items-center gap-4">
+<button class="bg-blue-400/90 backdrop-blur-md p-4 rounded-full shadow-[0_0_40px_rgba(171,199,255,0.3)] border border-white/20 hover:scale-110 hover:brightness-110 transition-transform active:scale-90 duration-150">
+<span class="material-symbols-outlined text-slate-900" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</button>
+</div>
+<!-- Footer -->
+<footer class="bg-slate-950 w-full py-16 px-8 mt-auto border-t border-white/5">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 font-['Inter'] leading-relaxed text-slate-400">
+<div class="space-y-6">
+<div class="text-lg font-bold text-blue-100">The Intelligence Atelier</div>
+<p class="text-sm text-slate-500 max-w-xs">Building the architectural foundations of the machine age. Quietly elite education for the sovereign few.</p>
+</div>
+<div>
+<h4 class="text-blue-300 font-bold text-sm mb-6 uppercase tracking-widest">Resources</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Courses</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Corporate Training</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Documentation</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">API Access</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-blue-300 font-bold text-sm mb-6 uppercase tracking-widest">Company</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-blue-200 transition-colors" href="#">About</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-blue-300 font-bold text-sm mb-6 uppercase tracking-widest">Connect</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">terminal</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">mail</span>
+</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-white/5 text-center md:text-left">
+<p class="text-xs text-slate-600">© 2024 The Intelligence Atelier. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

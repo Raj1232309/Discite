@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Intelligence Atelier | Master the Future of Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#d7e2ff",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "on-tertiary": "#3c2f00",
+                    "outline-variant": "#414754",
+                    "on-tertiary-container": "#4e3d00",
+                    "on-error": "#690005",
+                    "on-background": "#e1e2ea",
+                    "on-primary-fixed-variant": "#004590",
+                    "on-secondary": "#072f62",
+                    "surface-bright": "#36393f",
+                    "surface-container-high": "#272a30",
+                    "background": "#101319",
+                    "outline": "#8b91a0",
+                    "primary-container": "#448fff",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "error-container": "#93000a",
+                    "inverse-on-surface": "#2d3036",
+                    "inverse-primary": "#005cbc",
+                    "surface-container": "#1d2025",
+                    "on-error-container": "#ffdad6",
+                    "surface-variant": "#32353b",
+                    "tertiary-container": "#cba72f",
+                    "tertiary-fixed": "#ffe088",
+                    "on-primary-container": "#002859",
+                    "on-surface-variant": "#c1c6d7",
+                    "error": "#ffb4ab",
+                    "secondary-fixed": "#d7e2ff",
+                    "surface-container-highest": "#32353b",
+                    "on-primary-fixed": "#001b3f",
+                    "tertiary": "#e9c349",
+                    "on-surface": "#e1e2ea",
+                    "on-tertiary-fixed": "#241a00",
+                    "secondary-container": "#26467a",
+                    "on-secondary-container": "#97b5f1",
+                    "on-primary": "#002f66",
+                    "surface-tint": "#abc7ff",
+                    "surface-container-lowest": "#0b0e13",
+                    "secondary-fixed-dim": "#abc7ff",
+                    "secondary": "#abc7ff",
+                    "on-secondary-fixed-variant": "#26467a",
+                    "inverse-surface": "#e1e2ea",
+                    "surface": "#101319",
+                    "surface-dim": "#101319",
+                    "surface-container-low": "#191c21",
+                    "primary": "#abc7ff",
+                    "on-secondary-fixed": "#001b3f",
+                    "primary-fixed-dim": "#abc7ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .glass {
+        background: rgba(50, 53, 59, 0.6);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .ghost-border {
+        outline: 1px solid rgba(139, 145, 160, 0.15);
+      }
+      .gradient-primary {
+        background: linear-gradient(135deg, #abc7ff 0%, #448fff 100%);
+      }
+      .perspective-card {
+        transform: perspective(1000px) rotateX(2deg) rotateY(-1deg);
+      }
+      body {
+        background-color: #101319;
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+</head>
+<body class="text-on-background">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-900/60 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_0_rgba(68,143,255,0.06)]">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-blue-200">The Intelligence Atelier</div>
+<div class="hidden md:flex items-center space-x-12 font-['Inter'] tracking-tight text-on-surface-variant">
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">Courses</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">Hackathons</a>
+<a class="text-slate-400 hover:text-blue-100 transition-colors" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-slate-400 hover:text-blue-100 font-medium transition-colors">Login</button>
+<button class="gradient-primary text-on-primary-container px-6 py-2.5 rounded-xl font-bold hover:brightness-110 active:scale-95 transition-all">Enroll Now</button>
+</div>
+</div>
+</nav>
+<!-- Side Navigation Bar (AI Assistant) -->
+<div class="fixed bottom-8 right-8 rounded-full p-4 bg-blue-400/90 backdrop-blur-md border border-white/20 shadow-[0_0_40px_rgba(171,199,255,0.3)] flex items-center justify-center z-50 hover:scale-110 hover:brightness-110 transition-transform active:scale-90 duration-150 group">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-slate-900" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-900 mt-1">AI Assistant</span>
+</div>
+</div>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="w-full lg:w-1/2 z-10 py-20">
+<div class="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full bg-tertiary/10 ghost-border">
+<span class="text-tertiary text-[10px] font-bold uppercase tracking-[0.1em]">Prestige Training</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-black tracking-tighter text-on-surface leading-[0.9] mb-8">
+                    Master the <br/><span class="text-primary">Future of</span> <br/>Intelligence
+                </h1>
+<p class="text-on-surface-variant text-lg md:text-xl leading-relaxed max-w-xl mb-12">
+                    Bespoke AI education for the modern architect. We provide executive-grade curriculum designed to transform corporate workflows through sovereign intelligence.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="gradient-primary text-on-primary-container px-10 py-5 rounded-xl text-lg font-bold shadow-[0_0_40px_rgba(68,143,255,0.2)] hover:scale-105 transition-transform">
+                        Explore Courses
+                    </button>
+<button class="px-10 py-5 rounded-xl text-lg font-bold ghost-border text-on-surface hover:bg-white/5 transition-colors">
+                        Corporate Solutions
+                    </button>
+</div>
+</div>
+<!-- Asymmetric Floating 3D Element Container -->
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-full lg:w-3/5 h-full opacity-60 lg:opacity-100 pointer-events-none">
+<div class="relative w-full h-full perspective-card">
+<!-- Placeholder for Spline/3D Object -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-[500px] h-[500px] rounded-full bg-primary/20 blur-[120px]"></div>
+<div class="w-[300px] h-[300px] rounded-full bg-tertiary/10 blur-[80px] -mt-40 -ml-40"></div>
+<div class="relative z-20 glass ghost-border p-12 rounded-[3rem] shadow-2xl">
+<div class="grid grid-cols-2 gap-4">
+<div class="w-24 h-24 rounded-2xl bg-primary/40 animate-pulse"></div>
+<div class="w-24 h-24 rounded-2xl bg-on-surface-variant/20"></div>
+<div class="w-24 h-24 rounded-2xl bg-tertiary/30"></div>
+<div class="w-24 h-24 rounded-2xl bg-primary-container/40 animate-bounce"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Courses (Bento Grid) -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="mb-20">
+<h2 class="text-4xl font-bold tracking-tight text-on-surface mb-4">Curated Curriculums</h2>
+<div class="w-24 h-1 bg-primary"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Card -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-[2rem] bg-surface-container-low ghost-border p-10 hover:bg-surface-container-high transition-colors">
+<div class="absolute top-0 right-0 p-8">
+<span class="text-tertiary text-[10px] font-bold uppercase tracking-widest border border-tertiary/30 px-3 py-1 rounded">Executive Level</span>
+</div>
+<div class="max-w-md">
+<h3 class="text-3xl font-bold text-on-surface mb-4">Generative Architectures for Enterprise</h3>
+<p class="text-on-surface-variant mb-8 leading-relaxed">A deep dive into deploying LLMs within existing corporate infrastructures while maintaining data sovereignty and security.</p>
+<div class="flex items-center gap-4 text-primary font-bold group-hover:gap-6 transition-all cursor-pointer">
+<span>View Course Details</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<div class="mt-12 w-full h-64 rounded-xl overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-700">
+<img class="w-full h-full object-cover" data-alt="Abstract digital visualization of neural networks and glowing data streams in deep blue and gold aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzRepnpAOa1IAcKRzIVvwSSRfV2HeJmrq1Dbvb5P-HEaUfjvAmwiq_fwA4HbLXFdleWDovAx3l_DYHjfjTj_IBMLgMpTEZHoXfevPfSoHhmWZTaF5l-qWtIIec6Nz3fzmFOwwKIy7wXW9Z2yV3GUdYhCNd8DJOJKQHTnOmBBEHlxAQqgZ9bsLaJ3jeGhXWJt0kdsZEo0_4Iv_3goPhGOBqgTc2QIFV83_SbfK0yF7z2jXiVyqgNcDwKGlcPMqJ7y-wI-frQcq4gs71"/>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="bg-surface-container-low ghost-border p-8 rounded-[2rem] flex flex-col justify-between hover:bg-surface-container-high transition-colors group">
+<div>
+<span class="material-symbols-outlined text-tertiary mb-6" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h3 class="text-xl font-bold text-on-surface mb-2">Prompt Engineering Mastery</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">The art of linguistic precision in the age of generative models.</p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-xs text-on-surface-variant">12 Modules</span>
+<div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+</div>
+</div>
+<!-- Small Card 2 -->
+<div class="bg-surface-container-low ghost-border p-8 rounded-[2rem] flex flex-col justify-between hover:bg-surface-container-high transition-colors group">
+<div>
+<span class="material-symbols-outlined text-primary mb-6">insights</span>
+<h3 class="text-xl font-bold text-on-surface mb-2">AI Strategy for CXOs</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Navigating the transition from traditional SaaS to Agentic workflows.</p>
+</div>
+<div class="mt-8 flex justify-between items-center">
+<span class="text-xs text-on-surface-variant">6 Workshops</span>
+<div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+</div>
+</div>
+<!-- Card 4 (Smallest/Metadata) -->
+<div class="md:col-span-2 bg-gradient-to-r from-secondary-container/20 to-transparent ghost-border p-8 rounded-[2rem] flex items-center justify-between">
+<div class="flex gap-12">
+<div>
+<div class="text-3xl font-black text-on-surface tracking-tighter">5.0</div>
+<div class="text-[10px] uppercase font-bold text-on-surface-variant">Avg Rating</div>
+</div>
+<div>
+<div class="text-3xl font-black text-on-surface tracking-tighter">1,200+</div>
+<div class="text-[10px] uppercase font-bold text-on-surface-variant">Executives Trained</div>
+</div>
+</div>
+<button class="text-on-surface hover:text-primary transition-colors flex items-center gap-2">
+<span class="font-bold">Browse All</span>
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- How it Works (Tonal Layers) -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div>
+<h2 class="text-4xl font-bold tracking-tight text-on-surface mb-12">The Atelier Methodology</h2>
+<div class="space-y-12">
+<div class="flex gap-6">
+<div class="text-primary text-2xl font-black opacity-30">01</div>
+<div>
+<h4 class="text-lg font-bold text-on-surface mb-2">Diagnostic Audit</h4>
+<p class="text-on-surface-variant">We assess your team's current technical literacy and operational bottlenecks to tailor our curriculum.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="text-primary text-2xl font-black opacity-30">02</div>
+<div>
+<h4 class="text-lg font-bold text-on-surface mb-2">Immersive Sprints</h4>
+<p class="text-on-surface-variant">Intensive, hands-on sessions using live models and proprietary toolsets built for the Atelier.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="text-primary text-2xl font-black opacity-30">03</div>
+<div>
+<h4 class="text-lg font-bold text-on-surface mb-2">Sovereign Deployment</h4>
+<p class="text-on-surface-variant">Final integration support to ensure the intelligence built stays within your private perimeter.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square bg-surface rounded-[3rem] ghost-border overflow-hidden p-4 shadow-2xl">
+<div class="w-full h-full rounded-[2rem] bg-surface-container-highest/30 flex items-center justify-center border border-white/5">
+<img class="w-full h-full object-cover opacity-80 mix-blend-screen" data-alt="High-contrast black and white photography of architectural blueprints overlaid with glowing blue digital circuits" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeB663s6ICQXCM0XxGwoXfg3Nj-QhQsQU3VUCTi_qOlvoBWt3A0vfjQ2q844Lrx3vYvXXfOfzBcnUqZrIu8IllIEXQgxjCVT0Z7JM5C0zSCH7P13cr-YHOybj_yv8AawqOReK8spITWV-iFjATLotkYxU7DvC3aPajCl6EnbYgj9rlorQR0J_2bXqiOY92p011YaL8ezib1Lp7Mo-5J_W0R-_CJSFZ_SSAur4hm2QjH61A5cu06XNf957FHE3OGnSnH2nYsJ_rkQQB"/>
+</div>
+</div>
+<div class="absolute -bottom-8 -left-8 glass ghost-border p-8 rounded-3xl max-w-xs shadow-xl">
+<p class="text-sm font-medium italic text-on-surface">"The Intelligence Atelier didn't just teach us tools; they gave us a new mental model for the AI era."</p>
+<div class="mt-4 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-slate-700"></div>
+<span class="text-xs font-bold text-primary">CTO, Vertex Global</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Placeholder -->
+<section class="py-32 px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<h2 class="text-4xl font-bold tracking-tight text-on-surface max-w-md">Trusted by the Architects of Tomorrow</h2>
+<p class="text-on-surface-variant max-w-xs text-right">Join 50+ Fortune 500 companies in our private alumni network.</p>
+</div>
+<div class="flex gap-6 overflow-x-auto pb-12 snap-x scrollbar-hide">
+<!-- Testimonial 1 -->
+<div class="snap-center shrink-0 w-full md:w-[450px] bg-surface-container ghost-border p-10 rounded-[2.5rem]">
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface text-xl leading-relaxed mb-8">"Unparalleled depth. This is not another online course; it's a fundamental shift in executive training."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Professional headshot of a mature business leader in a dark suit with a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAadqk2bMi6Dp6dMKpSHsa_aGdyrHuvPhLbnH-g1zNvFW-98glyNCS4tqKNbcaqD2CdWFOAvdsnevVL_UQx8fwGudlL5pRUptZ4Pj9k-36Wb878-XpVLIYWEFsCrip0P64GTiHE3fHE8pxzmG7m0p9bI-3u_ZOVDQ4AvnFkWP5MhuMC_nj0mG4Z1g_COcQP8OEKpK_olmzCoThB2OERtUzjKZuzjFq1HBSTQVkjgquBwYaqh8jMQwv3GswNXUfkine0AXQ-wLIGfi0a"/>
+<div>
+<div class="font-bold text-on-surface">Elena Rodriguez</div>
+<div class="text-xs text-on-surface-variant">Managing Director, NeuraSystems</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="snap-center shrink-0 w-full md:w-[450px] bg-surface-container ghost-border p-10 rounded-[2.5rem]">
+<div class="flex gap-1 mb-6">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface text-xl leading-relaxed mb-8">"The only platform that addresses AI from a sovereign perspective. Essential for modern enterprises."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a young tech innovator with glasses and a soft blue studio light from the side" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGhKtamiY4WnrFGw_n3gIvMHA40oDgAmRWuEjiQ2N8043s7sUslDrmZr304sKUssd6Rakbm1eVUQo9Xqi6AXcHC0bs9sVLRT0U2NDP-wVLf9tyBpTSOZpgmTPySr5XqQs15tQU9rnyd3vfhOieD9KNF0E3Wq2THAL8RXhfVhkXnOHaQOyRD9kzjftXRb09_5bbumbxwWaqFUbd-PyCh2Y5o9stHWwfnH-IvTJOhCo9zPd237yNW4YGXRIV-Fc_rW0MH4aEsTBAaQVP"/>
+<div>
+<div class="font-bold text-on-surface">Marcus Thorne</div>
+<div class="text-xs text-on-surface-variant">Founder, Altus Labs</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Canvas -->
+<section class="px-8 pb-32">
+<div class="max-w-7xl mx-auto rounded-[3rem] bg-gradient-to-br from-primary-container to-secondary-container p-20 text-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<img class="w-full h-full object-cover mix-blend-overlay" data-alt="Microscopic texture of crystalline structure with glowing neon edges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXpabXtDyxypsQXjKcRdzCyg1TpAYMHmjIUNxI9mDPjqNJ7ZfxsJz_Bav6uOSRT6v8mgFygusw98rgVv4q00Cr_TQH2FGswFcMMDkNx8I-lVl2MOQEEuf6333Tlm0WGw5tHU8BCKes-TFGI-NeyU6mIZPD06ANjPiZtdh3fQOykU3XzhHN239BMPb9Ew0CNnvBrMsPpFxlkao_4wHgdRSR2LWZCwxYTnVFAJbuvfJi-hctkbhRJxxLJCEg7PkkXiQCcVKFIe7SBF2L"/>
+</div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="text-5xl font-black text-on-primary-container tracking-tighter mb-6">Secure Your Digital Legacy</h2>
+<p class="text-on-primary-container/80 text-lg mb-12">Enrollment for the Summer cohort is now open. Seats are limited to ensure high-touch instruction.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-slate-950 text-white px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform">Get Started Today</button>
+<button class="bg-white/10 backdrop-blur-md text-on-primary-container px-10 py-5 rounded-2xl font-bold border border-white/20 hover:bg-white/20 transition-colors">Book a Consultation</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-950 w-full py-16 px-8 mt-auto tonal-shift">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto font-['Inter'] leading-relaxed text-slate-400">
+<div class="col-span-1 md:col-span-1">
+<div class="text-lg font-bold text-blue-100 mb-6">The Intelligence Atelier</div>
+<p class="text-sm">Redefining education for the age of sovereign intelligence. Expert-led, enterprise-ready.</p>
+</div>
+<div>
+<h5 class="text-blue-300 font-bold mb-6">Ecosystem</h5>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Courses</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Hackathons</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Research</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Alumni</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-blue-300 font-bold mb-6">Solutions</h5>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Corporate Training</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Custom Curriculum</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Strategy Consulting</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-blue-300 font-bold mb-6">Legal</h5>
+<ul class="space-y-4 text-slate-500">
+<li><a class="hover:text-blue-200 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-blue-200 transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-white/5 text-center text-slate-600 text-xs">
+            © 2024 The Intelligence Atelier. All rights reserved.
+        </div>
+</footer>
+</body></html>
